@@ -1,0 +1,1 @@
+run_id,timestamp,model_name,model_family,params_b,quant_method,bits_per_weight,file_size_gb,hardware_name,hardware_tier,device_type,vram_gb,ram_gb,mem_bandwidth_gbs,context_length,prompt_tok_s,gen_tok_s,peak_mem_gb,perplexity,kl_divergence_vs_fp16,task_score,task_name,source,notes
