@@ -1,18 +1,28 @@
 # Midterm plan
 
-Owners below are proposed starting assignments. Each item is a reviewable deliverable.
+Assignments are proposed owners. Completed means implemented and checked locally; real-world
+accuracy and live inference are separate deliverables. No benchmark observations are fabricated.
 
-| Done | Deliverable / next action | Owner | Acceptance |
+| Done | Deliverable / action | Owner | Acceptance / current state |
 |---|---|---|---|
-| [ ] | 1. Inventory owned hardware and fill test matrix | Lenny Yanza | Actual chip, RAM/VRAM, bandwidth source, availability recorded |
-| [ ] | 2. Pin llama.cpp revision and run first GGUF sweep | Lenny Yanza | Raw commands/logs, corpus hash, five repetitions, validated CSV |
-| [ ] | 3. Review benchmark database and external provenance | Lenny Yanza | Reproducible runs, no estimated values stored as measurements |
-| [ ] | 1. Define comparable quality tasks and feature protocol | Robert Savely | Fixed corpus/tokenizer/task versions; matched FP16 reference plan |
-| [ ] | 2. Train first predictor after two hardware groups exist | Robert Savely | Saved artifact, hardware-held-out MAE/MAPE against baseline |
-| [ ] | 3. Analyze errors and sparse hardware coverage | Robert Savely | Comparison table, failure cases, limitations in notebook/report |
-| [ ] | 1. Configure LLM endpoint and review 25 extraction fixtures | Xiangxi Wang | Secrets in env; expected facts and unknowns checked |
-| [ ] | 2. Evaluate live hardware extraction | Xiangxi Wang | Field accuracy, null handling and clarification failures reported |
-| [ ] | 3. Build CLI chat demonstration connecting parser to predictions | Xiangxi Wang | Measured/estimated labels, unknowns and alternatives demonstrated |
+| [x] | Validated benchmark CSV/SQLite schema, llama.cpp wrapper and tests | Lenny Yanza | Existing scaffold preserved; CSV remains header-only |
+| [x] | Four-model curated Hub catalog with real GGUF/MLX/AWQ/GPTQ sizes | Lenny Yanza | Metadata-only cache, revision-pinned links, offline startup |
+| [x] | Cited hardware reference table and capacity/KV estimator | Lenny Yanza | Null/TODO where bandwidth/variants unverified; unified RAM counted once |
+| [ ] | 1. Inventory owned hardware and complete remaining spec-sheet TODOs | Lenny Yanza | Physical config IDs, RAM/VRAM, bandwidth sources, available machines |
+| [ ] | 2. Collect first real GGUF benchmark sweep | Lenny Yanza | Pinned backend, warmup/repetitions, context-depth protocol, raw logs |
+| [ ] | 3. Measure memory peaks and partial offload behavior | Lenny Yanza | Compare observed peaks/decode to estimator; review external provenance |
+| [x] | Baseline and goal-aware recommendation ranking | Robert Savely | Existing bandwidth formula reused; naive comparison with honest ties |
+| [x] | Hardware-held-out gradient boosting and automatic artifact refresh | Robert Savely | Readiness/domain/freshness/MAE gates; offline synthetic-fixture tests |
+| [ ] | 1. Define matched quality tasks and collect FP16/quant comparisons | Robert Savely | Corpus/tokenizer/revision fixed; quality-retention claims need measurements |
+| [ ] | 2. Train first real predictor and review held-out errors | Robert Savely | Actual data across hardware groups; MAE/MAPE table and failure analysis |
+| [ ] | 3. Compare to llmfit and naive largest-model Q4_K_M | Robert Savely | Same prompts, hardware, candidates/context; fit/speed/task-quality outcomes |
+| [x] | HF extraction, existing provider option and offline rule fallback | Xiangxi Wang | Parser identity visible; no-token/API-error paths work; mocked API tests |
+| [x] | Gradio Advisor / Benchmark data / How it works tabs | Xiangxi Wang | Editable specs, follow-up questions, labeled metrics/tooltips, filtered CSV |
+| [x] | Local demo integration for gaming GPU, Mac and weak laptop | Xiangxi Wang | Running HTTP/API flows verified without credentials; no weights downloaded |
+| [ ] | 1. Validate HF extraction live with a configured token | Xiangxi Wang | Default Qwen3-4B-Instruct-2507; provider/account support verified live |
+| [ ] | 2. Score extraction fixtures and review UI visually/responsively | Xiangxi Wang | Field accuracy, ambiguity, multi-GPU followups, keyboard/mobile layout |
+| [ ] | 3. Deploy reviewed app to HF Space after owner's approval | Xiangxi Wang | Explicit approval first; add HF_TOKEN as Space secret; verify offline fallback |
 
-Integration gate: all three midterm deliverables reviewed by a teammate; ruff and pytest pass.
-A trained predictor requires actual data collection; scaffold tests use synthetic fixtures only.
+Integration gate: teammate review, ruff and pytest pass, real measurements distinguished from
+external metadata and estimates. Windows visual automation was unavailable during implementation;
+local HTTP/Gradio API verification covers the three demo flows. No Space was created or pushed.

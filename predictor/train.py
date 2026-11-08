@@ -1,6 +1,7 @@
 """Grouped out-of-fold evaluation, then fit first predictor on all observations."""
 
 import argparse
+import hashlib
 import pickle
 from pathlib import Path
 
@@ -75,18 +76,36 @@ def train(rows):
         models[name] = make_pipeline().fit(x, y)
     if not models:
         raise ValueError("Need labeled observations from at least two distinct hardware names")
-    return {"label": "estimated", "models": models}, report
+    speed_rows = [r for r in rows if r.gen_tok_s is not None]
+    return {
+        "label": "estimated",
+        "models": models,
+        "validation": report,
+        "n_speed_rows": len(speed_rows),
+        "n_speed_hardware": len({r.hardware_name for r in speed_rows}),
+        "domain": {
+            "model_families": sorted({r.model_family for r in speed_rows}),
+            "min_bandwidth": min((r.mem_bandwidth_gbs for r in speed_rows), default=0),
+            "max_bandwidth": max((r.mem_bandwidth_gbs for r in speed_rows), default=0),
+            "min_size": min((r.file_size_gb for r in speed_rows), default=0),
+            "max_size": max((r.file_size_gb for r in speed_rows), default=0),
+            "quant_methods": sorted({r.quant_method for r in speed_rows}),
+            "min_context": min((r.context_length for r in speed_rows), default=0),
+            "max_context": max((r.context_length for r in speed_rows), default=0),
+        },
+    }, report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--csv", default="data/benchmarks.csv")
-    parser.add_argument("--output", default="data/predictor.pkl")
+    parser.add_argument("--output", default="predictor/artifacts/model.pkl")
     args = parser.parse_args()
     try:
         artifact, report = train(read_csv(args.csv))
     except ValueError as error:
         parser.exit(2, f"{error}\n")
+    artifact["data_sha256"] = hashlib.sha256(Path(args.csv).read_bytes()).hexdigest()
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     with Path(args.output).open("wb") as stream:
         pickle.dump(artifact, stream)

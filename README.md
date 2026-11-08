@@ -1,61 +1,135 @@
+---
+title: Model Quantizer
+emoji: "⚙️"
+colorFrom: green
+colorTo: blue
+sdk: gradio
+sdk_version: 6.31.0
+app_file: app.py
+python_version: "3.11"
+pinned: false
+short_description: Evidence-labeled local LLM quantization advice
+---
+
 # Model Quantizer: Your AI Quantization Advisor
 
-CPE 595 course project by **Lenny Yanza, Robert Savely, Xiangxi Wang**.
-Helps hobbyists choose open-weight LLMs and quantization options for their own hardware.
+CPE 595 project by **Lenny Yanza, Robert Savely, Xiangxi Wang**.
+Describe your hardware and goal, correct the extracted specs, and get a model/quantization
+recommendation plus alternatives with inspectable **measured / external / estimated** labels.
 
 **Describe -> Understand -> Predict -> Recommend**
 
-1. Describe hardware and goals in plain language.
-2. Understand explicit facts using validated structured LLM output; ask about unknowns.
-3. Predict decode speed, memory and quality using benchmark observations and gradient boosting.
-4. Recommend a top pick and alternatives (post-midterm implementation).
+## Run locally (Windows PowerShell)
 
-Every displayed performance number must carry `measured` or `estimated`. Schema `source`
-records observation provenance (`measured` or `external`); external observations must retain
-citations and be displayed as `measured (external)` only when their source describes a measurement.
-Predictions and the physics baseline carry `estimated`. Missing values stay unknown.
-No benchmark data, trained artifact, or quality-retained percentage is fabricated here.
-
-## Setup (Python 3.11+)
+The existing `.venv` uses Python 3.13. A fresh checkout needs Python 3.11+:
 
 ```powershell
 py -3.13 -m venv .venv
-.venv/Scripts/Activate.ps1
-python -m pip install -e .
-Copy-Item .env.example .env
-python -m pytest
-python -m ruff check .
+.venv\Scripts\python -m pip install -e .
+.venv\Scripts\python app.py
 ```
 
-No models are downloaded by setup or tests. See [benchmark instructions](benchmarks/README.md).
-The extraction transport uses any compatible `/chat/completions` endpoint; alternative providers
-can supply a callable returning JSON to `extract_specs(description, transport=...)`.
-API keys come from environment variables, never version control. Backend JSON-schema support varies.
+Open **http://127.0.0.1:7860**. No token or model download is required for the offline demo.
+The bundled metadata cache contains real Hub file sizes and pinned download links; it contains
+no weights. Startup makes no Hub catalog request. Clicking a download link is a separate action.
 
-## Predictor
+Try these inputs (use **Start a new conversation** between machines):
+
+- `RTX 3060 12GB, 32GB RAM, coding and chat, prioritize quality`
+- `M2 MacBook Air 16GB unified memory, chat and writing`
+- `CPU-only laptop, 8GB RAM, want fast chat, context 2048`
+
+Tabs: **Advisor** (chat, editable specs, recommendation table with hover sources),
+**Benchmark data** (filtered CSV, observation counts), **How it works** (formulas, validation status).
+Unknown values prompt follow-up questions. Enter GPU bandwidth manually when the hardware table
+has a null value; those entries deliberately avoid guessing unverified spec-sheet numbers.
+AMD GGUF use requires a compatible ROCm/Vulkan llama.cpp build; recommendations do not install runtimes.
+
+## Optional LLM extraction
 
 ```powershell
-python -m predictor.train --csv data/benchmarks.csv --output data/predictor.pkl
-python -m predictor.evaluate --csv data/benchmarks.csv
+Copy-Item .env.example .env
 ```
 
-The initial CSV contains only its header. Training intentionally fails with an actionable message
-until labeled data spans at least two distinct hardware names. Hardware names must uniquely identify
-physical configurations (including memory/accelerator configuration). Preprocessing is fit inside each
-leave-one-hardware-out fold. Decode is compared against bandwidth/weight-size; memory and quality
-against training-fold means. MAPE excludes zero ground truths and reports the contributing count.
-Quality task names must encode dataset/version/protocol; scores are normalized to [0,1].
-Perplexity experiments must use the same corpus, tokenizer/model family and protocol; filter the CSV
-to comparable experiments before training. Perplexity is not a quality-retained percentage.
-Only load trusted local pickle artifacts. The baseline ignores compute, KV cache, offload and overhead;
-it is an ideal estimate, not a hardware guarantee. Sparse datasets cannot establish generalization.
+Set `HF_TOKEN` and optionally `HF_EXTRACT_MODEL` in `.env`. The default is
+[`Qwen/Qwen3-4B-Instruct-2507`](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507),
+which was listed live with an inference provider when checked during implementation.
+Availability, JSON-schema support and provider billing depend on your account/provider.
+`huggingface_hub.InferenceClient` requests structured JSON; Pydantic validates it.
+With `SPEC_PROVIDER=auto`, HF is preferred, then the existing OpenAI-compatible endpoint
+(`LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`). `SPEC_PROVIDER=offline` guarantees no inference call.
+Missing credentials, API errors and invalid output fall back to regex + cited hardware lookup.
+The UI reports the parser used. Hardware descriptions are sent to the selected provider only
+when API extraction is configured. Do not put keys in Git or the browser UI.
 
-## Roadmap
+## Refresh real model metadata
 
-- Midterm: reproducible benchmark database, first trained predictor, hardware parsing prototype.
-- After midterm: quality retention relative to matched FP16 runs, memory feasibility checks,
-  recommendation ranking and chat UI; deployment follows validation.
-- Scope: 3-5 models, 4-6 quantization methods, approximately five owned hardware tiers.
+```powershell
+.venv\Scripts\python -m advisor.refresh_catalog
+```
 
-See [midterm owners](docs/MIDTERM_PLAN.md), [test matrix](docs/TEST_MATRIX.md), and
-[contribution workflow](CONTRIBUTING.md). Installed skills and vetting: [SKILLS.md](docs/SKILLS.md).
+Curated repositories live in `data/models.yaml`. HfApi lists actual quant files with byte sizes;
+only small `config.json` metadata is fetched to calculate KV cache. GGUF shards and safetensors
+shards are summed. URLs are pinned to the observed revision. Failures retain previous metadata
+and are recorded in the cache. `data/catalog_cache.json` is committed for offline use.
+Each option includes its actual fetch time, source URL and config source.
+
+The four base models are Qwen2.5 1.5B Instruct, Qwen2.5 Coder 3B Instruct,
+Qwen2.5 Coder 7B Instruct, and Llama 3.2 3B Instruct. Curated GGUF, MLX, AWQ and GPTQ
+options are included where metadata is available. Check repository licenses before use.
+The app advises; it does not download or run model weights.
+
+## Benchmarks and learning
+
+`data/benchmarks.csv` remains header-only until actual observations are collected.
+Follow [benchmark instructions](benchmarks/README.md); never add synthetic demo results.
+Benchmark counts of estimated rows remain zero: predictions are not observations.
+
+```powershell
+.venv\Scripts\python -m predictor.train --csv data/benchmarks.csv --output predictor/artifacts/model.pkl
+.venv\Scripts\python -m predictor.evaluate --csv data/benchmarks.csv
+```
+
+The original training pipeline still uses leave-one-hardware-out validation and compares decode
+MAE/MAPE to the bandwidth baseline. With no data, the command exits with an actionable message.
+The web app rereads CSV data per request and automatically retrains a local artifact after changes
+once at least 12 decode observations span three hardware configurations. Those are demo readiness
+thresholds, not evidence of statistical sufficiency. It uses learned speed only if validation MAE
+beats baseline, the artifact matches the current CSV, and the input lies within supported ranges.
+Partial offload stays on the baseline. Exact observations require explicit physical configuration,
+model revision, quantization and protocol matches; see [advisor protocol](docs/ADVISOR.md).
+Artifacts are local trusted pickle files, gitignored; never load third-party pickles.
+On a free Space the training artifact/cache changes are ephemeral unless committed separately.
+No trained accuracy claim exists until real runs have been collected and validated.
+
+## What is estimated today?
+
+- Memory/KV size and runtime overhead; the fit policy and GPU/host allocation.
+- Decode speed (ideal bandwidth bound), host bandwidth defaults, and offload behavior.
+- Ordinal quant quality, model-size capability proxy, use-case fit and ranking utility.
+- User-reported/extracted hardware fields (unverified) and requested/default context length.
+- Learned predictions remain estimates once enabled; validation error is held-out estimated error.
+
+Hub file sizes/configs and cited hardware lookup specs are **external**, not our measurements.
+No quality-retained percentage is invented. The top pick maximizes an explicit heuristic over the
+naive largest-model Q4_K_M choice; ties and infeasible naive picks are reported honestly.
+Real quality/speed superiority and the llmfit comparison are still unmeasured.
+
+## Validation
+
+```powershell
+.venv\Scripts\python -m pytest
+.venv\Scripts\python -m ruff check .
+```
+
+Tests mock network calls and LLM responses. See [midterm plan](docs/MIDTERM_PLAN.md),
+[test matrix](docs/TEST_MATRIX.md), [contributing](CONTRIBUTING.md), and [skills](docs/SKILLS.md).
+
+## Hugging Face Spaces
+
+This repository includes Gradio Spaces metadata and `requirements.txt`.
+Run and review locally first. Deployment requires the project owner's explicit approval.
+No Space has been created by this implementation. Once approved, deploy the app source and cache,
+and add `HF_TOKEN` under **Space settings -> Secrets**, never as a public variable or tracked file.
+Offline mode remains available without the secret. Spaces sets `SPACE_ID`, enabling the public
+container binding `0.0.0.0`; local runs bind only to `127.0.0.1`.

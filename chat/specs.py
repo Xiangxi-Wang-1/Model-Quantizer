@@ -18,10 +18,14 @@ class HardwareSpec(BaseModel):
     model_config = ConfigDict(extra="forbid")
     hardware_name: str | None = None
     chip: str | None = None
-    device_type: Literal["cuda", "metal", "cpu"] | None = None
+    device_type: Literal["cuda", "metal", "cpu", "rocm"] | None = None
     vram_gb: Nonnegative | None = None
     ram_gb: Positive | None = None
     mem_bandwidth_gbs: Positive | None = None
     unified_memory: bool | None = None
     goal: UserGoal = Field(default_factory=UserGoal)
+    cpu_mem_bandwidth_gbs: Positive | None = None
+    hardware_tier: str = "user"
+    benchmark_protocol: str | None = None
+    evidence: dict[str, str] = Field(default_factory=dict)
     clarification_questions: list[str] = Field(default_factory=list)

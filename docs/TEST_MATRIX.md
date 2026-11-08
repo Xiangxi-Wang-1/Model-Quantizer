@@ -14,14 +14,16 @@ confirmed by the team before downloading. No downloads occur in this scaffold.
 
 Each cell lists owned tier IDs tested, or N/A with reason. Blank means untested.
 GGUF is a format: record its exact quant variant and effective bits/weight in every row.
-Other runtimes require future benchmark adapters; llama.cpp runner supports GGUF only.
+The advisor catalog includes GGUF, MLX, AWQ and GPTQ metadata. Benchmark adapters for
+non-GGUF runtimes remain to be implemented; llama.cpp runner supports GGUF only.
+EXL2 and bitsandbytes are future scope, not currently recommended by the web app.
 
 | Candidate model | GGUF / llama.cpp | AWQ | GPTQ | EXL2 | MLX | bitsandbytes |
 |---|---|---|---|---|---|---|
-| Qwen2.5 3B | | | | | | |
-| Qwen2.5 7B | | | | | | |
+| Qwen2.5 1.5B Instruct | | | | | | |
+| Qwen2.5 Coder 3B Instruct | | | | | | |
 | Llama 3.2 3B | | | | | | |
-| Mistral 7B v0.3 (optional) | | | | | | |
+| Qwen2.5 Coder 7B Instruct | | | | | | |
 
 Record exact revision, quant configuration, licensing/access, context, thread/batch/offload settings,
 warmup, repetitions, power mode and thermal conditions. Use identical corpus/protocol within quality

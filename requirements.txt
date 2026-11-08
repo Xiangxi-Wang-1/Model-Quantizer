@@ -1,0 +1,3 @@
+# Hugging Face Spaces installs the editable local package and declared dependencies.
+gradio==6.31.0
+-e .
