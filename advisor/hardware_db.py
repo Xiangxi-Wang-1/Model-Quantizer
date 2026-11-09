@@ -1,5 +1,6 @@
 """Spec-sheet lookups, never laptop specifications inferred from desktop names."""
 
+import math
 import re
 
 import yaml
@@ -13,6 +14,7 @@ def load_hardware(path=DATA / "hardware.yaml"):
 
 def lookup_hardware(text, entries=None):
     normalized = re.sub(r"[ _-]+", " ", text.lower())
+    normalized = re.sub(r"\b(rtx|gtx|rx)\s*(\d)", r"\1 \2", normalized)
     for entry in sorted(entries or load_hardware(), key=lambda x: len(x["name"]), reverse=True):
         names = [entry["name"], *entry.get("aliases", [])]
         if any(
@@ -27,6 +29,8 @@ def enrich(spec, text=""):
     entry = lookup_hardware(spec.chip or text)
     if not entry:
         return spec
+    if spec.device_type and spec.device_type != entry["device_type"]:
+        return spec
     values = spec.model_dump()
     evidence = dict(spec.evidence)
     # Desktop Ti/Super and laptop variants must not inherit reference desktop specs.
@@ -37,7 +41,7 @@ def enrich(spec, text=""):
             if key in ("vram_gb", "mem_bandwidth_gbs"):
                 continue
         if key == "mem_bandwidth_gbs" and spec.vram_gb and entry.get("vram_gb"):
-            if spec.vram_gb != entry["vram_gb"]:
+            if not math.isclose(spec.vram_gb, entry["vram_gb"], rel_tol=0.08):
                 continue
         if values.get(key) is None and value is not None:
             values[key] = value

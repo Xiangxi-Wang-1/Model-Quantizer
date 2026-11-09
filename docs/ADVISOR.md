@@ -66,12 +66,19 @@ held-out MAE. Repeated samples still need independent hardware coverage and erro
 ## Transparent ranking and naive comparator
 
 Utility is a heuristic, not a quality score. Inputs: log model-size proxy, quant bit fraction,
-responsiveness capped at 40 tok/s, curated use-case match and partial-offload penalty.
+responsiveness `tok_s / (tok_s + 30)`, curated use-case match and partial-offload penalty.
 Weights in recommend.py vary with quality/speed/memory priority. Candidate deduplication uses
 repository downloads; those are not per-file downloads and do not establish Q4_K_M popularity.
 The requested naive comparator assumes Q4_K_M and chooses the largest model. If infeasible,
 report a capacity advantage. Otherwise show improved or tied utility under the same rule.
 A measured performance/quality win is not asserted. Real llmfit/user-task comparison remains.
+
+The default priority is balanced. The UI requests all eligible rankings before selecting a
+shortlist: keep the top pick, then show different base models before repeating quantizations.
+Desktop automatic mode uses GGUF for a consistent beginner runtime; Apple Silicon can use MLX
+too. Advanced format selection retains the full catalog. Source and benchmark semantics are
+unchanged. Local OS hardware detection is separate from benchmark measurement and refuses to
+run on a hosted Space.
 
 ## Validate / demo
 

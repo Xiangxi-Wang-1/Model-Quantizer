@@ -33,15 +33,18 @@ def utility(option, memory, speed, spec):
     # Unitless heuristic, not a measured model-quality score. Same rule for naive baseline.
     bits = min(option["bits_per_weight"], 8) / 8
     size = math.log1p(option["params_b"]) / math.log(9)
-    responsiveness = min(float(speed.value or 0) / 40, 1)
+    tok_s = float(speed.value or 0)
+    responsiveness = tok_s / (tok_s + 30)
     relevance = float(spec.goal.use_case in option["use_cases"])
-    priority = spec.goal.priority or "quality"
+    priority = spec.goal.priority or "balanced"
     if priority == "speed":
         score = 0.60 * responsiveness + 0.15 * size + 0.10 * bits + 0.15 * relevance
     elif priority == "memory":
         score = 0.55 / (1 + memory.total.value) + 0.15 * size + 0.15 * bits + 0.15 * relevance
-    else:
+    elif priority == "quality":
         score = 0.35 * size + 0.30 * bits + 0.15 * responsiveness + 0.20 * relevance
+    else:
+        score = 0.30 * size + 0.20 * bits + 0.30 * responsiveness + 0.20 * relevance
     if memory.fit == "partial offload":
         score -= 0.12
     return score
@@ -85,7 +88,7 @@ def recommend(spec, options, rows=(), limit=5, **speed_kwargs):
             else "general instruction model"
         )
         explanation = (
-            f"{memory.fit}; {use}; balances {spec.goal.priority or 'quality'} with capacity."
+            f"{memory.fit}; {use}; balances {spec.goal.priority or 'balanced'} with capacity."
         )
         considered.append(Recommendation(option, memory, speed, quality, score, explanation))
     considered.sort(key=lambda r: (-r.utility, r.memory.total.value, r.option["id"]))
@@ -121,7 +124,7 @@ def recommend(spec, options, rows=(), limit=5, **speed_kwargs):
             "Q4_K_M popularity is assumed; Hub downloads are repository-level only."
         )
     return {
-        "recommendations": considered[: max(1, min(limit, 5))],
+        "recommendations": considered[: max(1, min(limit, 100))],
         "rejected": rejected,
         "comparison": comparison,
         "naive": naive,

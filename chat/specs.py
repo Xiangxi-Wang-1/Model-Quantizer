@@ -11,7 +11,7 @@ class UserGoal(BaseModel):
     model_config = ConfigDict(extra="forbid")
     use_case: str | None = None
     context_length: int | None = Field(default=None, gt=0)
-    priority: Literal["speed", "quality", "memory"] | None = None
+    priority: Literal["balanced", "speed", "quality", "memory"] | None = None
 
 
 class HardwareSpec(BaseModel):

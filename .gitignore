@@ -19,3 +19,6 @@ dist/
 data/raw/*
 !data/raw/.gitkeep
 pytest-cache-files-*/
+.taste-skill/
+# Local design tooling is restored with npx; avoid vendoring its full asset library.
+.agents/skills/design-taste-frontend/

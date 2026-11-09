@@ -7,6 +7,8 @@ from threading import Lock
 import pandas as pd
 
 from advisor.catalog import load_catalog
+from advisor.experience import format_options, recovery_message, resolve_short_reply, shortlist
+from advisor.hardware_db import enrich
 from advisor.paths import ARTIFACT, DATA
 from advisor.recommend import recommend
 from advisor.speed import MIN_GROUPS, MIN_ROWS, observations, predictor_status
@@ -45,7 +47,9 @@ def merge_specs(previous, fresh):
         return fresh
     old = HardwareSpec.model_validate(previous)
     # Naming a new chip starts a new hardware description; goal can carry over.
-    new_hardware = fresh.chip and fresh.chip != old.chip
+    new_hardware = (fresh.chip and old.chip and fresh.chip != old.chip) or (
+        fresh.device_type and old.device_type and fresh.device_type != old.device_type
+    )
     values = fresh.model_dump() if new_hardware else old.model_dump()
     for key, value in fresh.model_dump().items():
         if key in {"goal", "clarification_questions", "evidence", "hardware_tier"}:
@@ -65,7 +69,7 @@ def merge_specs(previous, fresh):
     return result
 
 
-def advise(spec):
+def advise(spec, format_preference="Automatic"):
     rows = observations()
     notices = []
     try:
@@ -75,7 +79,11 @@ def advise(spec):
             f"Automatic training unavailable ({type(error).__name__}); baseline available."
         )
     catalog = load_catalog()
-    result = recommend(spec, catalog["options"], rows)
+    formats = format_options(spec, format_preference)
+    options = [o for o in catalog["options"] if formats is None or o["format"] in formats]
+    result = recommend(spec, options, rows, limit=100)
+    result["eligible_count"] = len(result["recommendations"])
+    result["recommendations"] = shortlist(result["recommendations"])
     result["catalog_status"] = {
         "refreshed_at": catalog.get("refreshed_at", "not refreshed"),
         "options": len(catalog["options"]),
@@ -83,12 +91,19 @@ def advise(spec):
     }
     result["notices"] = notices
     result["status"] = predictor_status()
+    result["recovery"] = recovery_message(spec, result)
     return result
 
 
-def describe(text, previous=None):
+def understand(text, previous=None):
     extraction = extract_with_info(text)
+    extraction.spec = resolve_short_reply(text, previous, extraction.spec)
     spec = merge_specs(previous, extraction.spec)
+    return spec, extraction
+
+
+def describe(text, previous=None):
+    spec, extraction = understand(text, previous)
     return spec, extraction, advise(spec)
 
 
@@ -121,6 +136,10 @@ def correct_specs(state, fields):
             data[key] = value if value != "" else None
             if key in old.evidence and value != getattr(old, key):
                 data["evidence"][key] = "estimated: corrected by user; not measured."
+    if fields.get("device_type") != old.device_type and fields.get("chip") == old.chip:
+        data["chip"] = None
+        if fields.get("hardware_name") == old.hardware_name:
+            data["hardware_name"] = None
     if fields.get("vram_gb") != old.vram_gb or fields.get("chip") != old.chip:
         if fields.get("mem_bandwidth_gbs") == old.mem_bandwidth_gbs:
             data["mem_bandwidth_gbs"] = None
@@ -132,5 +151,7 @@ def correct_specs(state, fields):
         "priority": fields.get("priority"),
     }
     spec = HardwareSpec.model_validate(data)
+    if spec.chip:
+        spec = enrich(spec, spec.chip)
     spec.clarification_questions = followups(spec)
     return spec

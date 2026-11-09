@@ -33,6 +33,24 @@ Open **http://127.0.0.1:7860**. No token or model download is required for the o
 The bundled metadata cache contains real Hub file sizes and pinned download links; it contains
 no weights. Startup makes no Hub catalog request. Clicking a download link is a separate action.
 
+Start with a hardware description, click a setup preset, or choose **Use this PC** in the local
+app. The main action is **Find my model**; technical fields are optional. Open **Preferences**
+to change speed/precision/memory priorities and conversation length; results recalculate.
+The top recommendation includes three alternatives, source details, runtime instructions and
+a **Save recommendation** report. A short follow-up such as `16GB` answers the pending memory
+question. Full conversation history stays out of the way once the necessary details are known.
+
+Shareable demo links: [Gaming PC](http://127.0.0.1:7860/?setup=gaming),
+[MacBook](http://127.0.0.1:7860/?setup=macbook),
+[Basic laptop](http://127.0.0.1:7860/?setup=laptop).
+On a deployed app, the same `?setup=` query works on that app's URL.
+
+Automatic format selection uses GGUF on desktops, with MLX also available on Apple Silicon.
+Choose other formats under Advanced options. Use this PC never reads hardware on a hosted Space;
+it is local-only. Windows detection uses OS memory information and nvidia-smi when available.
+An unsupported GPU remains unknown, so the app can ask for it rather than assuming CPU-only.
+OS-reported RAM/VRAM are labeled measured hardware values, not model benchmark observations.
+
 Try these inputs (use **Start a new conversation** between machines):
 
 - `RTX 3060 12GB, 32GB RAM, coding and chat, prioritize quality`
@@ -44,6 +62,12 @@ Tabs: **Advisor** (chat, editable specs, recommendation table with hover sources
 Unknown values prompt follow-up questions. Enter GPU bandwidth manually when the hardware table
 has a null value; those entries deliberately avoid guessing unverified spec-sheet numbers.
 AMD GGUF use requires a compatible ROCm/Vulkan llama.cpp build; recommendations do not install runtimes.
+
+The UI follows the requested [Taste skill](https://www.tasteskill.dev/) palette/type guidance,
+adapted to the existing Gradio app. Geist is bundled locally with its open font license.
+See [UX decisions](docs/UX_PLAN.md) for the simplified flow and design-tool adaptation.
+The [UI review](docs/UI_REVIEW.md) records screenshots, functional checks and the nonpassing
+landing-page gate; it does not claim complete design or accessibility certification.
 
 ## Optional LLM extraction
 

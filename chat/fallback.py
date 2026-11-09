@@ -11,7 +11,10 @@ MEMORY = r"(\d+(?:\.\d+)?)\s*(?:gb|gib)\b(?!\s*/\s*s)"
 def followups(spec):
     questions = []
     if spec.device_type is None:
-        questions.append("Do you have an NVIDIA/AMD GPU, an Apple Silicon Mac, or CPU only?")
+        if (spec.hardware_name or "").startswith("Mac (chip unknown)"):
+            questions.append("Does your Mac have an Apple M-series chip or an Intel processor?")
+        else:
+            questions.append("Do you have an NVIDIA/AMD GPU, an Apple Silicon Mac, or CPU only?")
     if spec.device_type in ("cuda", "rocm") and spec.vram_gb is None:
         questions.append(
             "How much dedicated GPU VRAM is installed, and is this a desktop or laptop?"
@@ -29,21 +32,33 @@ def parse_fallback(text):
     if not text.strip():
         raise ValueError("Description cannot be empty")
     entry = lookup_hardware(text)
-    spec = HardwareSpec(chip=entry["name"] if entry else None)
+    spec = HardwareSpec(
+        chip=entry["name"] if entry else None,
+        device_type=entry.get("device_type") if entry else None,
+        unified_memory=entry.get("unified_memory") if entry else None,
+    )
     lower = text.lower()
-    if re.search(r"cpu[ -]?only|no (?:dedicated )?gpu|integrated (?:graphics|gpu)", lower):
+    if re.search(r"cpu[ -]?only|no (?:dedicated )?gpu|integrated (?:graphics|gpu)", lower) or (
+        re.fullmatch(r"\s*cpu\s*", lower)
+    ):
         spec.device_type, spec.vram_gb = "cpu", 0
     elif re.search(r"\bcuda\b|\brtx\b|\bgtx\b|nvidia", lower):
         spec.device_type = "cuda"
-    elif re.search(r"\brocm\b|\bradeon\b|\brx\s*\d{4}", lower):
+    elif re.search(r"\brocm\b|\bradeon\b|\brx\s*\d{4}|\bamd\s+gpu\b", lower):
         spec.device_type = "rocm"
     elif re.search(r"\bm[1-4]\b|apple silicon", lower):
         spec.device_type, spec.unified_memory = "metal", True
-    multi_gpu = bool(re.search(r"two gpus|dual gpu|\d+\s*[x?]\s*(?:rtx|gpu)|each.*vram", lower))
+    elif re.search(r"\bmac(?:book)?\b", lower) and spec.device_type is None:
+        spec.hardware_name = "Mac (chip unknown)"
+    multi_gpu = bool(
+        re.search(r"two gpus|dual gpu|\d+\s*[x\u00d7]\s*(?:rtx|gpu)|each.*vram", lower)
+    )
     for match in re.finditer(MEMORY, lower):
         amount = float(match[1])
         before = lower[max(0, match.start() - 25) : match.start()]
         after = lower[match.end() : match.end() + 24]
+        # A label on the next quantity must not label this one ("8GB and 16GB RAM").
+        after = re.split(r"[,;]|\band\b|\d+(?:\.\d+)?\s*(?:gb|gib)\b", after, maxsplit=1)[0]
         if amount <= 0:
             continue
         if re.search(r"vram|gpu memory", after[:15]) or re.search(r"vram[: =]*$", before):
@@ -87,6 +102,7 @@ def parse_fallback(text):
         (
             name
             for name, pattern in [
+                ("balanced", r"\bbalanced?\b"),
                 ("speed", r"prioriti[sz]e speed|fast|quick|speed"),
                 ("quality", r"prioriti[sz]e quality|best quality|quality first"),
                 ("memory", r"prioriti[sz]e memory|low memory|smallest"),
