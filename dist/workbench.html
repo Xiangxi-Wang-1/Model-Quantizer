@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantize a model | Model Quantizer</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./workbench.mjs"></script>
+<style>
+.work-form{display:grid;gap:14px;padding:0;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin-top:20px}
+.work-form label,.description{display:grid;gap:5px;font-weight:600}
+.work-form input:not([type=checkbox]),.work-form select,.description textarea{width:100%;box-sizing:border-box;font:inherit;padding:8px;color:#132824;background:#fff;border:1px solid #adc6b6;border-radius:7px;min-width:0}
+.work-form .whole{grid-column:1/-1}
+.work-action{border:0;background:#145d49;color:white;padding:10px 15px;border-radius:8px;font-weight:650;margin:8px 5px 8px 0;justify-self:start}
+.work-action:disabled{opacity:.55}
+.file-picker{display:flex;align-items:center;flex-wrap:wrap;gap:0 8px}
+#source-status{min-width:0;overflow-wrap:anywhere}
+#plan-preview,#job-details{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+#result-command{overflow:auto;background:#f2f5ef;padding:10px}
+.table-scroll{overflow:auto}
+#candidate-table{width:100%;border-collapse:collapse}
+#candidate-table th,#candidate-table td{padding:7px;border-bottom:1px solid #cddbd0;text-align:left}
+@media(max-width:600px){.work-form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">Model Quantizer</div><a href="/advisor">Open the offline advisor</a></header>
+<main>
+<section class="hero"><h1>Quantize a model</h1><p>Plan a conversion from your model's specifications and target hardware. Measure candidates locally to verify speed and quality.</p></section>
+<section class="panel method">
+<h2>Target hardware and workload</h2>
+<p id="inventory" role="status">Checking available memory.</p>
+<details>
+<summary>Describe your setup in your own words</summary>
+<p id="chat-help"></p>
+<label class="description">Hardware and goals<textarea id="description" rows="3" maxlength="1000" placeholder="CPU only, 8 GiB available, 4 threads, 4096-token context, prioritize speed"></textarea></label>
+<button id="parse-setup" class="work-action" type="button" disabled>Fill in setup</button>
+<p id="chat-result" role="status"></p>
+</details>
+<form class="work-form" id="plan-form">
+<div class="whole">
+<div class="file-picker">
+<button id="choose-file" class="work-action" type="button" aria-describedby="file-help" disabled>Browse GGUF file</button>
+<span id="source-status" role="status">No file chosen</span>
+</div>
+<input id="model-file" type="file" accept=".gguf" hidden>
+<p id="file-help">Select a single-file FP16, BF16, or FP32 GGUF.</p>
+<label>Source GGUF<select id="source-file" required></select></label>
+</div>
+<label>Target hardware name<input id="device" placeholder="e.g. Intel Core i7-1255U" maxlength="100"></label>
+<label>Runtime backend<select id="mode"><option value="cpu">CPU</option><option value="cuda">CUDA</option><option value="metal">Metal</option><option value="rocm">ROCm</option><option value="vulkan">Vulkan</option><option value="sycl">SYCL</option></select></label>
+<label>Usable RAM or VRAM (GiB)<input id="capacity" type="number" min="0.1" max="4096" step="0.1" required></label>
+<label>Context (tokens)<input id="context" type="number" min="512" max="1048576" value="2048" required></label>
+<label>Device memory bandwidth (GB/s, optional)<input id="bandwidth" type="number" min="0.1" max="20000" step="any"></label>
+<label>CPU threads<input id="threads" type="number" min="1" max="256" value="4" required></label>
+<label>Priority<select id="priority"><option value="balanced">Balanced</option><option value="speed">Speed</option><option value="quality">Quality</option></select></label>
+<label>Use case<input id="use" value="General chat" maxlength="280"></label>
+<label class="whole"><span><input id="flash" type="checkbox"> Enable Flash Attention on the target runtime</span></label>
+<button id="plan-button" class="work-action" type="submit" disabled>Score conversion formats</button>
+</form>
+<p id="plan-preview" role="status"></p>
+<div class="table-scroll"><table id="candidate-table" hidden aria-label="Fitting quantization formats"><thead><tr><th>Format</th><th>Memory</th><th>Generation speed</th><th>Perplexity ratio</th></tr></thead><tbody id="candidates"></tbody></table></div>
+<p>Measurements use this computer and the installed llama.cpp build. Use the same device and backend as your target to verify the plan.</p>
+<p id="quality-help"></p>
+<button id="start-job" class="work-action" type="button" hidden>Convert recommended format</button>
+<button id="compare-job" class="work-action" type="button" hidden>Convert and benchmark</button>
+<p id="job-details" role="status"></p>
+<pre id="result-command" hidden></pre>
+<button id="save-measurements" class="work-action" type="button" hidden>Download measurements</button>
+</section>
+</main>
+</body>
+</html>

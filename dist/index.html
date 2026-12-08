@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Find a Qwen2.5 GGUF that fits the hardware you already own.">
+<title>Model Quantizer</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Model Quantizer</div><a href="#method">Method & data</a></header>
+<main>
+<section class="hero">
+<p class="kicker">LOCAL INFERENCE ADVISOR</p>
+<h1>Find the model<br>your hardware <em>can run.</em></h1>
+<p>Describe your machine. Compare GGUF options by memory, generation speed, and perplexity relative to FP16.</p>
+</section>
+<div class="workspace">
+<section class="panel chat" aria-labelledby="chat-title">
+<div class="head"><div><h2 id="chat-title">Describe your setup</h2><p id="mode">Hardware parser active</p></div><button id="reset" type="button" class="light">Reset</button></div>
+<div class="chat-content">
+<div id="messages" class="messages" role="log" aria-live="polite"><p class="message">What hardware do you have, and what would you like to run?</p></div>
+<div class="examples" aria-label="Example setups"><button type="button" data-example="Intel i7-1255U CPU only, 10 GB currently available, 3B at 4k context.">Intel i7 laptop</button>
+<button type="button" data-example="I have an RTX 3060 with 12 GB VRAM. I want a 7B coding model at 4k context.">RTX 3060</button>
+<button type="button" data-example="Base Apple M1 with 8 GB unified memory. Any model, prioritize speed.">Apple M1</button>
+<button type="button" data-example="RTX 4090 desktop with 24 GB VRAM. I want 32B at 8k context and I prioritize quality.">RTX 4090</button>
+</div>
+</div>
+<form id="composer"><label class="sr" for="message">Your message</label><textarea id="message" rows="2" maxlength="1000" placeholder="e.g. RTX 3060, 12 GB VRAM, 7B model"></textarea><button type="submit" id="send">Send</button></form>
+<div class="chat-foot"><button id="enable" class="text-button" type="button">Enable browser AI</button><span id="ai-status" role="status">Messages stay on this device.</span></div>
+</section>
+<section class="panel output" aria-labelledby="output-title">
+<div class="head"><div><h2 id="output-title">Recommendations</h2><p id="profile">No setup entered</p></div></div>
+<div id="results" aria-live="polite"><div class="empty"><span class="empty-icon" aria-hidden="true">▥</span><h3>Your comparison starts here</h3><p>Enter a setup or select an example to see what fits.</p></div></div>
+</section>
+</div>
+<section class="panel method" id="method" aria-labelledby="method-title">
+<h2 id="method-title">Method & data</h2>
+<div class="method-grid">
+<div><h3>Memory fit</h3><p>GGUF weights + FP16 KV cache + estimated runtime and system headroom. Capacity is interpreted as GiB. Use currently available memory when possible and allow for changes in system load.</p></div>
+<div><h3>Generation speed</h3><p>Published results appear for catalog matches. The learned fit uses GB10 text generation data. Estimates on other accelerators scale by peak bandwidth. Published and transferred speeds are limited to short-context guidance. An imported LM Studio run applies at the recorded context.</p></div>
+<div><h3>Quality proxy</h3><p>FP16 perplexity divided by quantized perplexity for the same model. Closer to 100% indicates less change on the source evaluation. Coding accuracy and other task scores require separate tests.</p></div>
+</div><div id="sources" class="sources"></div>
+</section>
+<section class="panel method" id="benchmark" aria-labelledby="benchmark-title">
+<h2 id="benchmark-title">Test in LM Studio</h2>
+<p>Download the suggested GGUF, open it in LM Studio, and run the project benchmark locally. You can compare two quantizations at the same context using generation speed, time to first token, and task scores.</p>
+<div class="benchmark-actions"><a href="https://lmstudio.ai/docs/developer" target="_blank" rel="noopener noreferrer">LM Studio setup</a><label class="light" for="import-report">Import benchmark JSON</label><input id="import-report" type="file" accept=".json,application/json"></div>
+<p id="import-status" role="status">Imported results stay in this tab. To share a measurement, send its numeric JSON report to the project team.</p>
+</section>
+</main>
+<footer>CPE 595 <span>·</span> Lenny Yanza, Robert Savely, Xiangxi Wang</footer>
+</body>
+</html>
