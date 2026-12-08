@@ -1,0 +1,9 @@
+/models/
+/quantized/
+/node_modules/
+*.gguf
+*.safetensors
+*.imatrix
+*.log
+.env
+.env.*
