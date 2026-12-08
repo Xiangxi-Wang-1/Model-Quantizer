@@ -1,0 +1,3382 @@
+[
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ1_S",
+    "baseline": 7.1888,
+    "ppl": 14.8577,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ1_M",
+    "baseline": 7.1888,
+    "ppl": 11.9806,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ2_XXS",
+    "baseline": 7.1888,
+    "ppl": 9.3865,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ2_XS",
+    "baseline": 7.1888,
+    "ppl": 8.846,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ2_S",
+    "baseline": 7.1888,
+    "ppl": 8.4072,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ2_M",
+    "baseline": 7.1888,
+    "ppl": 8.0723,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q2_K_S",
+    "baseline": 7.1888,
+    "ppl": 8.5407,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q2_K",
+    "baseline": 7.1888,
+    "ppl": 8.2095,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ3_XXS",
+    "baseline": 7.1888,
+    "ppl": 7.7015,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ3_S",
+    "baseline": 7.1888,
+    "ppl": 7.499,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q3_K_S",
+    "baseline": 7.1888,
+    "ppl": 7.7925,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ3_M",
+    "baseline": 7.1888,
+    "ppl": 7.4189,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q3_K_M",
+    "baseline": 7.1888,
+    "ppl": 7.4078,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q3_K_L",
+    "baseline": 7.1888,
+    "ppl": 7.3724,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ4_XS",
+    "baseline": 7.1888,
+    "ppl": 7.3048,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "IQ4_NL",
+    "baseline": 7.1888,
+    "ppl": 7.3052,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q4_0",
+    "baseline": 7.1888,
+    "ppl": 7.4732,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q4_K_S",
+    "baseline": 7.1888,
+    "ppl": 7.3112,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q4_K_M",
+    "baseline": 7.1888,
+    "ppl": 7.2854,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q4_1",
+    "baseline": 7.1888,
+    "ppl": 7.3175,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q5_K_S",
+    "baseline": 7.1888,
+    "ppl": 7.2559,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q5_0",
+    "baseline": 7.1888,
+    "ppl": 7.3312,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q5_K_M",
+    "baseline": 7.1888,
+    "ppl": 7.2543,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q5_1",
+    "baseline": 7.1888,
+    "ppl": 7.2346,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q6_K",
+    "baseline": 7.1888,
+    "ppl": 7.2196,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-27b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 27,
+    "quant": "Q8_0",
+    "baseline": 7.1888,
+    "ppl": 7.1939,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-27b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ1_S",
+    "baseline": 12.8792,
+    "ppl": 42.0753,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ1_M",
+    "baseline": 12.8792,
+    "ppl": 31.0114,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ2_XXS",
+    "baseline": 12.8792,
+    "ppl": 21.9391,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ2_XS",
+    "baseline": 12.8792,
+    "ppl": 18.7303,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ2_S",
+    "baseline": 12.8792,
+    "ppl": 17.1131,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ2_M",
+    "baseline": 12.8792,
+    "ppl": 15.817,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q2_K_S",
+    "baseline": 12.8792,
+    "ppl": 17.514,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ3_XXS",
+    "baseline": 12.8792,
+    "ppl": 14.3815,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q2_K",
+    "baseline": 12.8792,
+    "ppl": 15.8684,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ3_S",
+    "baseline": 12.8792,
+    "ppl": 13.555,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q3_K_S",
+    "baseline": 12.8792,
+    "ppl": 14.4857,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ3_M",
+    "baseline": 12.8792,
+    "ppl": 13.2669,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q3_K_M",
+    "baseline": 12.8792,
+    "ppl": 13.4964,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q3_K_L",
+    "baseline": 12.8792,
+    "ppl": 13.5088,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ4_XS",
+    "baseline": 12.8792,
+    "ppl": 13.1866,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "IQ4_NL",
+    "baseline": 12.8792,
+    "ppl": 13.1306,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q4_0",
+    "baseline": 12.8792,
+    "ppl": 13.0812,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q4_K_S",
+    "baseline": 12.8792,
+    "ppl": 12.9706,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q4_K_M",
+    "baseline": 12.8792,
+    "ppl": 13.0641,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q4_1",
+    "baseline": 12.8792,
+    "ppl": 12.9664,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q5_K_S",
+    "baseline": 12.8792,
+    "ppl": 12.8929,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q5_0",
+    "baseline": 12.8792,
+    "ppl": 13.0323,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q5_K_M",
+    "baseline": 12.8792,
+    "ppl": 12.9416,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q5_1",
+    "baseline": 12.8792,
+    "ppl": 12.9191,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q6_K",
+    "baseline": 12.8792,
+    "ppl": 12.8816,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-2b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 2,
+    "quant": "Q8_0",
+    "baseline": 12.8792,
+    "ppl": 12.888,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-2b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ1_S",
+    "baseline": 8.7884,
+    "ppl": 16.0064,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ1_M",
+    "baseline": 8.7884,
+    "ppl": 13.7255,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ2_XXS",
+    "baseline": 8.7884,
+    "ppl": 11.269,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ2_XS",
+    "baseline": 8.7884,
+    "ppl": 10.5628,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ2_S",
+    "baseline": 8.7884,
+    "ppl": 10.3671,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ2_M",
+    "baseline": 8.7884,
+    "ppl": 9.7973,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q2_K_S",
+    "baseline": 8.7884,
+    "ppl": 9.9206,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ3_XXS",
+    "baseline": 8.7884,
+    "ppl": 9.3955,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q2_K",
+    "baseline": 8.7884,
+    "ppl": 9.421,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ3_S",
+    "baseline": 8.7884,
+    "ppl": 9.2127,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q3_K_S",
+    "baseline": 8.7884,
+    "ppl": 9.083,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ3_M",
+    "baseline": 8.7884,
+    "ppl": 8.9791,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q3_K_M",
+    "baseline": 8.7884,
+    "ppl": 9.0172,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q3_K_L",
+    "baseline": 8.7884,
+    "ppl": 8.9965,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ4_XS",
+    "baseline": 8.7884,
+    "ppl": 8.8286,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "IQ4_NL",
+    "baseline": 8.7884,
+    "ppl": 8.8235,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q4_0",
+    "baseline": 8.7884,
+    "ppl": 8.834,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q4_K_S",
+    "baseline": 8.7884,
+    "ppl": 8.829,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q4_K_M",
+    "baseline": 8.7884,
+    "ppl": 8.8069,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q4_1",
+    "baseline": 8.7884,
+    "ppl": 8.8395,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q5_K_S",
+    "baseline": 8.7884,
+    "ppl": 8.8011,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q5_0",
+    "baseline": 8.7884,
+    "ppl": 8.7668,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q5_K_M",
+    "baseline": 8.7884,
+    "ppl": 8.7993,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q5_1",
+    "baseline": 8.7884,
+    "ppl": 8.7888,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q6_K",
+    "baseline": 8.7884,
+    "ppl": 8.7863,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "gemma-2-9b-it-GGUF",
+    "family": "gemma",
+    "recipe": "imatrix",
+    "params": 9,
+    "quant": "Q8_0",
+    "baseline": 8.7884,
+    "ppl": 8.7858,
+    "source": "https://huggingface.co/ThomasBaruzier/gemma-2-9b-it-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ1_S",
+    "baseline": 13.7126,
+    "ppl": 771.8958,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ1_M",
+    "baseline": 13.7126,
+    "ppl": 162.0038,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ2_XXS",
+    "baseline": 13.7126,
+    "ppl": 46.0426,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ2_XS",
+    "baseline": 13.7126,
+    "ppl": 30.7626,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ2_S",
+    "baseline": 13.7126,
+    "ppl": 25.4944,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ2_M",
+    "baseline": 13.7126,
+    "ppl": 21.1112,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q2_K_S",
+    "baseline": 13.7126,
+    "ppl": 24.5117,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ3_XXS",
+    "baseline": 13.7126,
+    "ppl": 17.2479,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q2_K",
+    "baseline": 13.7126,
+    "ppl": 26.1688,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q3_K_S",
+    "baseline": 13.7126,
+    "ppl": 19.1038,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ3_S",
+    "baseline": 13.7126,
+    "ppl": 15.6453,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ3_M",
+    "baseline": 13.7126,
+    "ppl": 15.4512,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q3_K_M",
+    "baseline": 13.7126,
+    "ppl": 14.9,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q3_K_L",
+    "baseline": 13.7126,
+    "ppl": 14.7286,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ4_XS",
+    "baseline": 13.7126,
+    "ppl": 14.1783,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "IQ4_NL",
+    "baseline": 13.7126,
+    "ppl": 14.1777,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q4_0",
+    "baseline": 13.7126,
+    "ppl": 14.4071,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q4_K_S",
+    "baseline": 13.7126,
+    "ppl": 14.0726,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q4_K_M",
+    "baseline": 13.7126,
+    "ppl": 14.0496,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q4_1",
+    "baseline": 13.7126,
+    "ppl": 14.1039,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q5_K_S",
+    "baseline": 13.7126,
+    "ppl": 13.8515,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q5_0",
+    "baseline": 13.7126,
+    "ppl": 13.8766,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q5_K_M",
+    "baseline": 13.7126,
+    "ppl": 13.8295,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q5_1",
+    "baseline": 13.7126,
+    "ppl": 13.7981,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q6_K",
+    "baseline": 13.7126,
+    "ppl": 13.7604,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-1B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 1,
+    "quant": "Q8_0",
+    "baseline": 13.7126,
+    "ppl": 13.7166,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-1B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ1_S",
+    "baseline": 11.1401,
+    "ppl": 125.097,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ1_M",
+    "baseline": 11.1401,
+    "ppl": 51.1917,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_XXS",
+    "baseline": 11.1401,
+    "ppl": 24.6228,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_XS",
+    "baseline": 11.1401,
+    "ppl": 17.6591,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_S",
+    "baseline": 11.1401,
+    "ppl": 15.8955,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_M",
+    "baseline": 11.1401,
+    "ppl": 14.5399,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q2_K_S",
+    "baseline": 11.1401,
+    "ppl": 15.7948,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_XXS",
+    "baseline": 11.1401,
+    "ppl": 12.7005,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q2_K",
+    "baseline": 11.1401,
+    "ppl": 14.8843,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_S",
+    "baseline": 11.1401,
+    "ppl": 12.2121,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_S",
+    "baseline": 11.1401,
+    "ppl": 12.8759,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_M",
+    "baseline": 11.1401,
+    "ppl": 11.8347,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_M",
+    "baseline": 11.1401,
+    "ppl": 11.6367,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_L",
+    "baseline": 11.1401,
+    "ppl": 11.59,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ4_XS",
+    "baseline": 11.1401,
+    "ppl": 11.3192,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ4_NL",
+    "baseline": 11.1401,
+    "ppl": 11.3142,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_0",
+    "baseline": 11.1401,
+    "ppl": 11.3154,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_K_S",
+    "baseline": 11.1401,
+    "ppl": 11.263,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_K_M",
+    "baseline": 11.1401,
+    "ppl": 11.2436,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_1",
+    "baseline": 11.1401,
+    "ppl": 11.2838,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_K_S",
+    "baseline": 11.1401,
+    "ppl": 11.1877,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_0",
+    "baseline": 11.1401,
+    "ppl": 11.158,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_K_M",
+    "baseline": 11.1401,
+    "ppl": 11.1836,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_1",
+    "baseline": 11.1401,
+    "ppl": 11.1873,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q6_K",
+    "baseline": 11.1401,
+    "ppl": 11.1385,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q8_0",
+    "baseline": 11.1401,
+    "ppl": 11.146,
+    "source": "https://huggingface.co/ThomasBaruzier/Llama-3.2-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ1_S",
+    "baseline": 7.3226,
+    "ppl": 63.4502,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ1_M",
+    "baseline": 7.3226,
+    "ppl": 26.8862,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ2_XXS",
+    "baseline": 7.3226,
+    "ppl": 15.1538,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ2_XS",
+    "baseline": 7.3226,
+    "ppl": 11.771,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ2_S",
+    "baseline": 7.3226,
+    "ppl": 10.5231,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ2_M",
+    "baseline": 7.3226,
+    "ppl": 9.5838,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q2_K_S",
+    "baseline": 7.3226,
+    "ppl": 10.6111,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q2_K",
+    "baseline": 7.3226,
+    "ppl": 9.857,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ3_XXS",
+    "baseline": 7.3226,
+    "ppl": 8.4925,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q3_K_S",
+    "baseline": 7.3226,
+    "ppl": 8.9094,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ3_S",
+    "baseline": 7.3226,
+    "ppl": 7.973,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ3_M",
+    "baseline": 7.3226,
+    "ppl": 7.9137,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q3_K_M",
+    "baseline": 7.3226,
+    "ppl": 7.8494,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q3_K_L",
+    "baseline": 7.3226,
+    "ppl": 7.7578,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ4_XS",
+    "baseline": 7.3226,
+    "ppl": 7.5211,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q4_0",
+    "baseline": 7.3226,
+    "ppl": 7.6204,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "IQ4_NL",
+    "baseline": 7.3226,
+    "ppl": 7.5144,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q4_K_S",
+    "baseline": 7.3226,
+    "ppl": 7.5198,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q4_K_M",
+    "baseline": 7.3226,
+    "ppl": 7.4975,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q4_1",
+    "baseline": 7.3226,
+    "ppl": 7.5353,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q5_K_S",
+    "baseline": 7.3226,
+    "ppl": 7.3903,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q5_0",
+    "baseline": 7.3226,
+    "ppl": 7.3982,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q5_K_M",
+    "baseline": 7.3226,
+    "ppl": 7.3962,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q5_1",
+    "baseline": 7.3226,
+    "ppl": 7.3843,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q6_K",
+    "baseline": 7.3226,
+    "ppl": 7.3538,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Meta-Llama-3.1-8B-Instruct-GGUF",
+    "family": "llama",
+    "recipe": "imatrix",
+    "params": 8,
+    "quant": "Q8_0",
+    "baseline": 7.3226,
+    "ppl": 7.3279,
+    "source": "https://huggingface.co/ThomasBaruzier/Meta-Llama-3.1-8B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ1_S",
+    "baseline": 15.1819,
+    "ppl": 30.0453,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ1_M",
+    "baseline": 15.1819,
+    "ppl": 24.9151,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ2_XXS",
+    "baseline": 15.1819,
+    "ppl": 21.4864,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ2_XS",
+    "baseline": 15.1819,
+    "ppl": 19.7829,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ2_S",
+    "baseline": 15.1819,
+    "ppl": 19.2041,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ2_M",
+    "baseline": 15.1819,
+    "ppl": 18.325,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q2_K_S",
+    "baseline": 15.1819,
+    "ppl": 18.3462,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ3_XXS",
+    "baseline": 15.1819,
+    "ppl": 16.9784,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q3_K_S",
+    "baseline": 15.1819,
+    "ppl": 17.7765,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ3_S",
+    "baseline": 15.1819,
+    "ppl": 16.3794,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q2_K",
+    "baseline": 15.1819,
+    "ppl": 17.6841,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ3_M",
+    "baseline": 15.1819,
+    "ppl": 16.3667,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ4_XS",
+    "baseline": 15.1819,
+    "ppl": 15.8792,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "IQ4_NL",
+    "baseline": 15.1819,
+    "ppl": 15.8468,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q4_0",
+    "baseline": 15.1819,
+    "ppl": 17.1007,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q3_K_M",
+    "baseline": 15.1819,
+    "ppl": 15.8499,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q3_K_L",
+    "baseline": 15.1819,
+    "ppl": 15.7298,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q4_1",
+    "baseline": 15.1819,
+    "ppl": 16.1819,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q4_K_S",
+    "baseline": 15.1819,
+    "ppl": 15.5497,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q5_0",
+    "baseline": 15.1819,
+    "ppl": 15.5038,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q4_K_M",
+    "baseline": 15.1819,
+    "ppl": 15.4428,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q5_K_S",
+    "baseline": 15.1819,
+    "ppl": 15.5266,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q5_1",
+    "baseline": 15.1819,
+    "ppl": 15.4875,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q5_K_M",
+    "baseline": 15.1819,
+    "ppl": 15.4788,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q6_K",
+    "baseline": 15.1819,
+    "ppl": 15.2145,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 0.5,
+    "quant": "Q8_0",
+    "baseline": 15.1819,
+    "ppl": 15.239,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ1_S",
+    "baseline": 10.1512,
+    "ppl": 193.6245,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ1_M",
+    "baseline": 10.1512,
+    "ppl": 66.9068,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ2_XXS",
+    "baseline": 10.1512,
+    "ppl": 33.3356,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ2_XS",
+    "baseline": 10.1512,
+    "ppl": 20.287,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ2_S",
+    "baseline": 10.1512,
+    "ppl": 18.2927,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ2_M",
+    "baseline": 10.1512,
+    "ppl": 15.4838,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q2_K_S",
+    "baseline": 10.1512,
+    "ppl": 16.0169,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ3_XXS",
+    "baseline": 10.1512,
+    "ppl": 12.3935,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q2_K",
+    "baseline": 10.1512,
+    "ppl": 14.1657,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q3_K_S",
+    "baseline": 10.1512,
+    "ppl": 12.4782,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ3_S",
+    "baseline": 10.1512,
+    "ppl": 11.4241,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ3_M",
+    "baseline": 10.1512,
+    "ppl": 11.4058,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q3_K_M",
+    "baseline": 10.1512,
+    "ppl": 11.3529,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q3_K_L",
+    "baseline": 10.1512,
+    "ppl": 11.1934,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ4_XS",
+    "baseline": 10.1512,
+    "ppl": 10.5302,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "IQ4_NL",
+    "baseline": 10.1512,
+    "ppl": 10.5116,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q4_0",
+    "baseline": 10.1512,
+    "ppl": 10.8217,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q4_K_S",
+    "baseline": 10.1512,
+    "ppl": 10.5236,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q4_K_M",
+    "baseline": 10.1512,
+    "ppl": 10.4628,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q4_1",
+    "baseline": 10.1512,
+    "ppl": 10.51,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q5_K_S",
+    "baseline": 10.1512,
+    "ppl": 10.2715,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q5_0",
+    "baseline": 10.1512,
+    "ppl": 10.3196,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q5_K_M",
+    "baseline": 10.1512,
+    "ppl": 10.2529,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q5_1",
+    "baseline": 10.1512,
+    "ppl": 10.2624,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q6_K",
+    "baseline": 10.1512,
+    "ppl": 10.203,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 1.5,
+    "quant": "Q8_0",
+    "baseline": 10.1512,
+    "ppl": 10.167,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-1.5B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ1_S",
+    "baseline": 5.9737,
+    "ppl": 22.0082,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ1_M",
+    "baseline": 5.9737,
+    "ppl": 15.079,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ2_XXS",
+    "baseline": 5.9737,
+    "ppl": 9.6047,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ2_XS",
+    "baseline": 5.9737,
+    "ppl": 8.3649,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ2_S",
+    "baseline": 5.9737,
+    "ppl": 8.1942,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ2_M",
+    "baseline": 5.9737,
+    "ppl": 7.7261,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q2_K_S",
+    "baseline": 5.9737,
+    "ppl": 8.0641,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q2_K",
+    "baseline": 5.9737,
+    "ppl": 7.6005,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ3_XXS",
+    "baseline": 5.9737,
+    "ppl": 6.9285,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q3_K_S",
+    "baseline": 5.9737,
+    "ppl": 6.8697,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ3_S",
+    "baseline": 5.9737,
+    "ppl": 6.6246,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ3_M",
+    "baseline": 5.9737,
+    "ppl": 6.6359,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q3_K_M",
+    "baseline": 5.9737,
+    "ppl": 6.5281,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q3_K_L",
+    "baseline": 5.9737,
+    "ppl": 6.4323,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ4_XS",
+    "baseline": 5.9737,
+    "ppl": 6.2005,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q4_0",
+    "baseline": 5.9737,
+    "ppl": 6.2928,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "IQ4_NL",
+    "baseline": 5.9737,
+    "ppl": 6.208,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q4_K_S",
+    "baseline": 5.9737,
+    "ppl": 6.163,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q4_K_M",
+    "baseline": 5.9737,
+    "ppl": 6.1311,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q4_1",
+    "baseline": 5.9737,
+    "ppl": 6.1674,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q5_K_S",
+    "baseline": 5.9737,
+    "ppl": 6.0411,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q5_0",
+    "baseline": 5.9737,
+    "ppl": 6.0504,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q5_K_M",
+    "baseline": 5.9737,
+    "ppl": 6.0389,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q5_1",
+    "baseline": 5.9737,
+    "ppl": 6.0366,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q6_K",
+    "baseline": 5.9737,
+    "ppl": 6.0004,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-14B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 14,
+    "quant": "Q8_0",
+    "baseline": 5.9737,
+    "ppl": 5.9821,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-14B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ1_S",
+    "baseline": 5.5191,
+    "ppl": 12.2991,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ1_M",
+    "baseline": 5.5191,
+    "ppl": 10.2638,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ2_XS",
+    "baseline": 5.5191,
+    "ppl": 7.3601,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ2_S",
+    "baseline": 5.5191,
+    "ppl": 7.2397,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ2_M",
+    "baseline": 5.5191,
+    "ppl": 6.7268,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q2_K_S",
+    "baseline": 5.5191,
+    "ppl": 6.9981,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q2_K",
+    "baseline": 5.5191,
+    "ppl": 6.6603,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ3_XXS",
+    "baseline": 5.5191,
+    "ppl": 6.157,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q3_K_S",
+    "baseline": 5.5191,
+    "ppl": 6.0878,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ3_S",
+    "baseline": 5.5191,
+    "ppl": 5.9886,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ3_M",
+    "baseline": 5.5191,
+    "ppl": 5.9942,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q3_K_M",
+    "baseline": 5.5191,
+    "ppl": 5.8008,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q3_K_L",
+    "baseline": 5.5191,
+    "ppl": 5.7812,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ4_XS",
+    "baseline": 5.5191,
+    "ppl": 5.6502,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ4_NL",
+    "baseline": 5.5191,
+    "ppl": 5.6408,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q4_0",
+    "baseline": 5.5191,
+    "ppl": 5.6946,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q4_K_S",
+    "baseline": 5.5191,
+    "ppl": 5.6367,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q4_K_M",
+    "baseline": 5.5191,
+    "ppl": 5.6224,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "IQ2_XXS",
+    "baseline": 5.5191,
+    "ppl": 8.0187,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q4_1",
+    "baseline": 5.5191,
+    "ppl": 5.6586,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q5_K_S",
+    "baseline": 5.5191,
+    "ppl": 5.568,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q5_0",
+    "baseline": 5.5191,
+    "ppl": 5.588,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q5_K_M",
+    "baseline": 5.5191,
+    "ppl": 5.567,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q5_1",
+    "baseline": 5.5191,
+    "ppl": 5.5734,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q6_K",
+    "baseline": 5.5191,
+    "ppl": 5.5305,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-32B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 32,
+    "quant": "Q8_0",
+    "baseline": 5.5191,
+    "ppl": 5.5221,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-32B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ1_S",
+    "baseline": 8.9888,
+    "ppl": 112.0612,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ1_M",
+    "baseline": 8.9888,
+    "ppl": 42.7456,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_XXS",
+    "baseline": 8.9888,
+    "ppl": 25.2117,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_XS",
+    "baseline": 8.9888,
+    "ppl": 15.9149,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_S",
+    "baseline": 8.9888,
+    "ppl": 14.5975,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ2_M",
+    "baseline": 8.9888,
+    "ppl": 12.8779,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q2_K_S",
+    "baseline": 8.9888,
+    "ppl": 13.0878,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q2_K",
+    "baseline": 8.9888,
+    "ppl": 11.8001,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_XXS",
+    "baseline": 8.9888,
+    "ppl": 10.6049,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_S",
+    "baseline": 8.9888,
+    "ppl": 15.5457,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_S",
+    "baseline": 8.9888,
+    "ppl": 9.9591,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ3_M",
+    "baseline": 8.9888,
+    "ppl": 9.9957,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_M",
+    "baseline": 8.9888,
+    "ppl": 14.0989,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q3_K_L",
+    "baseline": 8.9888,
+    "ppl": 13.8579,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ4_XS",
+    "baseline": 8.9888,
+    "ppl": 9.2935,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "IQ4_NL",
+    "baseline": 8.9888,
+    "ppl": 9.2824,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_0",
+    "baseline": 8.9888,
+    "ppl": 9.485,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_K_S",
+    "baseline": 8.9888,
+    "ppl": 9.2573,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_K_M",
+    "baseline": 8.9888,
+    "ppl": 9.2305,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q4_1",
+    "baseline": 8.9888,
+    "ppl": 9.2746,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_K_S",
+    "baseline": 8.9888,
+    "ppl": 9.1338,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_0",
+    "baseline": 8.9888,
+    "ppl": 9.1513,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_K_M",
+    "baseline": 8.9888,
+    "ppl": 9.1339,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q5_1",
+    "baseline": 8.9888,
+    "ppl": 9.1231,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q6_K",
+    "baseline": 8.9888,
+    "ppl": 9.069,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 3,
+    "quant": "Q8_0",
+    "baseline": 8.9888,
+    "ppl": 9.0114,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-3B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ1_S",
+    "baseline": 7.8961,
+    "ppl": 29.2065,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ1_M",
+    "baseline": 7.8961,
+    "ppl": 17.5876,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ2_XXS",
+    "baseline": 7.8961,
+    "ppl": 13.0997,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ2_XS",
+    "baseline": 7.8961,
+    "ppl": 10.6611,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ2_S",
+    "baseline": 7.8961,
+    "ppl": 10.236,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ2_M",
+    "baseline": 7.8961,
+    "ppl": 9.5241,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q2_K_S",
+    "baseline": 7.8961,
+    "ppl": 9.7181,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q2_K",
+    "baseline": 7.8961,
+    "ppl": 9.271,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ3_XXS",
+    "baseline": 7.8961,
+    "ppl": 8.677,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q3_K_S",
+    "baseline": 7.8961,
+    "ppl": 8.6524,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ3_S",
+    "baseline": 7.8961,
+    "ppl": 8.4723,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ3_M",
+    "baseline": 7.8961,
+    "ppl": 8.4488,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q3_K_M",
+    "baseline": 7.8961,
+    "ppl": 8.2232,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q3_K_L",
+    "baseline": 7.8961,
+    "ppl": 8.1675,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ4_XS",
+    "baseline": 7.8961,
+    "ppl": 8.0803,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "IQ4_NL",
+    "baseline": 7.8961,
+    "ppl": 8.0301,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q4_0",
+    "baseline": 7.8961,
+    "ppl": 7.9852,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q4_K_S",
+    "baseline": 7.8961,
+    "ppl": 8.0483,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q4_K_M",
+    "baseline": 7.8961,
+    "ppl": 7.997,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q4_1",
+    "baseline": 7.8961,
+    "ppl": 8.1016,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q5_K_S",
+    "baseline": 7.8961,
+    "ppl": 7.9466,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q5_0",
+    "baseline": 7.8961,
+    "ppl": 7.9939,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q5_K_M",
+    "baseline": 7.8961,
+    "ppl": 7.9279,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q5_1",
+    "baseline": 7.8961,
+    "ppl": 7.9334,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q6_K",
+    "baseline": 7.8961,
+    "ppl": 7.9066,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-GGUF",
+    "family": "qwen",
+    "recipe": "imatrix",
+    "params": 7,
+    "quant": "Q8_0",
+    "baseline": 7.8961,
+    "ppl": 7.8996,
+    "source": "https://huggingface.co/ThomasBaruzier/Qwen2.5-7B-Instruct-GGUF/blob/main/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q8_0",
+    "baseline": 6.23316,
+    "ppl": 6.234284,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q6_K",
+    "baseline": 6.23316,
+    "ppl": 6.253382,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q5_K_M",
+    "baseline": 6.23316,
+    "ppl": 6.288607,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q5_K_S",
+    "baseline": 6.23316,
+    "ppl": 6.336598,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q5_1",
+    "baseline": 6.23316,
+    "ppl": 6.337857,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q5_0",
+    "baseline": 6.23316,
+    "ppl": 6.363224,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q4_K_M",
+    "baseline": 6.23316,
+    "ppl": 6.407115,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q4_K_S",
+    "baseline": 6.23316,
+    "ppl": 6.500529,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q4_1",
+    "baseline": 6.23316,
+    "ppl": 6.682737,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q4_0",
+    "baseline": 6.23316,
+    "ppl": 6.700147,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q3_K_L",
+    "baseline": 6.23316,
+    "ppl": 6.787876,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q3_K_M",
+    "baseline": 6.23316,
+    "ppl": 6.888498,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q3_K_S",
+    "baseline": 6.23316,
+    "ppl": 7.863786,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 3 8B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 8,
+    "quant": "Q2_K",
+    "baseline": 6.23316,
+    "ppl": 9.751568,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q4_0",
+    "baseline": 3.4313,
+    "ppl": 3.555,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q4_1",
+    "baseline": 3.4313,
+    "ppl": 3.5125,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q5_0",
+    "baseline": 3.4313,
+    "ppl": 3.4744,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q2_K",
+    "baseline": 3.4313,
+    "ppl": 3.7339,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q3_K_S",
+    "baseline": 3.4313,
+    "ppl": 3.7019,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q3_K_M",
+    "baseline": 3.4313,
+    "ppl": 3.5932,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q3_K_L",
+    "baseline": 3.4313,
+    "ppl": 3.5617,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q4_K_S",
+    "baseline": 3.4313,
+    "ppl": 3.4852,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q4_K_M",
+    "baseline": 3.4313,
+    "ppl": 3.4725,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q5_K_S",
+    "baseline": 3.4313,
+    "ppl": 3.4483,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q5_K_M",
+    "baseline": 3.4313,
+    "ppl": 3.4451,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  },
+  {
+    "model": "Llama 2 70B",
+    "family": "llama",
+    "recipe": "plain",
+    "params": 70,
+    "quant": "Q6_K",
+    "baseline": 3.4313,
+    "ppl": 3.4367,
+    "source": "https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md"
+  }
+]

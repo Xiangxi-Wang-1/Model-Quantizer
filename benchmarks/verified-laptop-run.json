@@ -1,0 +1,80 @@
+{
+  "source": "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF",
+  "corpusSource": "https://raw.githubusercontent.com/pytorch/examples/main/word_language_model/data/wikitext-2/test.txt",
+  "model": {
+    "arch": "llama",
+    "name": "Smollm2 135M 8k Lc100K Mix1 Ep2",
+    "family": "smollm",
+    "params": 0.134515008,
+    "maxContext": 8192,
+    "bytesPerToken": 23040,
+    "layers": 30,
+    "moe": false
+  },
+  "formatCount": 16,
+  "eligibleCount": 16,
+  "protocol": {
+    "context": 512,
+    "threads": 4,
+    "mode": "cpu",
+    "priority": "balanced"
+  },
+  "qualityProtocol": {
+    "corpus": "d790b833ef8cf03a90db7bf1271b7520b83c45ce07ba3c1a9699df81e239eca0",
+    "context": 512,
+    "chunks": 4
+  },
+  "recommendation": "Q5_K_S",
+  "trials": [
+    {
+      "format": "Q4_K_M",
+      "sizeGiB": 0.098,
+      "speed": {
+        "kind": "measured",
+        "value": 95.89,
+        "low": 93.85,
+        "high": 97.24,
+        "hardware": "12th Gen Intel(R) Core(TM) i7-1255U",
+        "build": "3e4dfa8f3",
+        "backend": "CPU",
+        "context": 512,
+        "generated": 64,
+        "repetitions": 3,
+        "params": 134515008,
+        "weightBytes": 103668480
+      },
+      "quality": {
+        "kind": "measured",
+        "metric": "perplexity ratio",
+        "value": 95.52,
+        "baseline": 14.1546,
+        "ppl": 14.818
+      }
+    },
+    {
+      "format": "Q5_K_S",
+      "sizeGiB": 0.102,
+      "speed": {
+        "kind": "measured",
+        "value": 95.6,
+        "low": 86.21,
+        "high": 109.73,
+        "hardware": "12th Gen Intel(R) Core(TM) i7-1255U",
+        "build": "3e4dfa8f3",
+        "backend": "CPU",
+        "context": 512,
+        "generated": 64,
+        "repetitions": 3,
+        "params": 134515008,
+        "weightBytes": 108188928
+      },
+      "quality": {
+        "kind": "measured",
+        "metric": "perplexity ratio",
+        "value": 96.61,
+        "baseline": 14.1546,
+        "ppl": 14.6506
+      }
+    }
+  ]
+}
