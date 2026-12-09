@@ -7,3 +7,24 @@
 *.log
 .env
 .env.*
+
+# Python advisor (merged from Lenny's model-quantizer)
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+!.env.example
+*.bin
+*.pt
+*.pth
+*.pkl
+*.joblib
+data/raw/*
+!data/raw/.gitkeep
+pytest-cache-files-*/
+.taste-skill/
+# Local design tooling is restored with npx; avoid vendoring its full asset library.
+.agents/skills/design-taste-frontend/

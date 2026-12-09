@@ -1,0 +1,1556 @@
+{
+  "version": 1,
+  "refreshed_at": "2026-11-08T23:11:19.014868+00:00",
+  "options": [
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-AWQ@3ecffa0ceb27851800f45519bab9c457a04405e1:4bit",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-AWQ",
+      "revision": "3ecffa0ceb27851800f45519bab9c457a04405e1",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "AWQ",
+      "quant": "4bit",
+      "quant_method": "AWQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 1614553840,
+      "file_size_gb": 1.61455384,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1614553840,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-AWQ/resolve/3ecffa0ceb27851800f45519bab9c457a04405e1/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-AWQ/resolve/3ecffa0ceb27851800f45519bab9c457a04405e1/model.safetensors?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-AWQ/tree/3ecffa0ceb27851800f45519bab9c457a04405e1",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.797082+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 16746,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q2_K",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q2_K",
+      "quant_method": "GGUF:Q2_K",
+      "bits_per_weight": 2,
+      "size_bytes": 752880160,
+      "file_size_gb": 0.75288016,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q2_k.gguf",
+          "size_bytes": 752880160,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q2_k.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q2_k.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773688+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q3_K_M",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 924455968,
+      "file_size_gb": 0.924455968,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q3_k_m.gguf",
+          "size_bytes": 924455968,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q3_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q3_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773702+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q4_K_M",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 1117320736,
+      "file_size_gb": 1.117320736,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "size_bytes": 1117320736,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773708+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q5_K_M",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 1285494304,
+      "file_size_gb": 1.285494304,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q5_k_m.gguf",
+          "size_bytes": 1285494304,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q5_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q5_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773711+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q6_K",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q6_K",
+      "quant_method": "GGUF:Q6_K",
+      "bits_per_weight": 6,
+      "size_bytes": 1464178720,
+      "file_size_gb": 1.46417872,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q6_k.gguf",
+          "size_bytes": 1464178720,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q6_k.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q6_k.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773715+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9:Q8_0",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 1894532128,
+      "file_size_gb": 1.894532128,
+      "files": [
+        {
+          "name": "qwen2.5-1.5b-instruct-q8_0.gguf",
+          "size_bytes": 1894532128,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q8_0.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.773718+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 486839,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4@4f5a0e31008e2966e8f787964bcc4e1105e03dc3:4bit",
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4",
+      "revision": "4f5a0e31008e2966e8f787964bcc4e1105e03dc3",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GPTQ",
+      "quant": "4bit",
+      "quant_method": "GPTQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 1149862960,
+      "file_size_gb": 1.14986296,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1149862960,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4/resolve/4f5a0e31008e2966e8f787964bcc4e1105e03dc3/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4/resolve/4f5a0e31008e2966e8f787964bcc4e1105e03dc3/model.safetensors?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4/tree/4f5a0e31008e2966e8f787964bcc4e1105e03dc3",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.812961+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 2996,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-AWQ@5d2659311fbbae1ec6ccc83e0fae9778bb469494:4bit",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-AWQ",
+      "revision": "5d2659311fbbae1ec6ccc83e0fae9778bb469494",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "AWQ",
+      "quant": "4bit",
+      "quant_method": "AWQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 2686704624,
+      "file_size_gb": 2.686704624,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 2686704624,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-AWQ/resolve/5d2659311fbbae1ec6ccc83e0fae9778bb469494/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-AWQ/resolve/5d2659311fbbae1ec6ccc83e0fae9778bb469494/model.safetensors?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-AWQ/tree/5d2659311fbbae1ec6ccc83e0fae9778bb469494",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.933815+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 95616,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q2_K",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q2_K",
+      "quant_method": "GGUF:Q2_K",
+      "bits_per_weight": 2,
+      "size_bytes": 1376856512,
+      "file_size_gb": 1.376856512,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q2_k.gguf",
+          "size_bytes": 1376856512,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q2_k.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q2_k.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813402+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q3_K_M",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 1724178880,
+      "file_size_gb": 1.72417888,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q3_k_m.gguf",
+          "size_bytes": 1724178880,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q3_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q3_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813411+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q4_K_M",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 2104932800,
+      "file_size_gb": 2.1049328,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+          "size_bytes": 2104932800,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813415+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q5_K_M",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 2438740416,
+      "file_size_gb": 2.438740416,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q5_k_m.gguf",
+          "size_bytes": 2438740416,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q5_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q5_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813418+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q6_K",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q6_K",
+      "quant_method": "GGUF:Q6_K",
+      "bits_per_weight": 6,
+      "size_bytes": 2793411008,
+      "file_size_gb": 2.793411008,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q6_k.gguf",
+          "size_bytes": 2793411008,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q6_k.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q6_k.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813421+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF@f74adce6aa16316c625447af059dbebe4983757c:Q8_0",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 3616088512,
+      "file_size_gb": 3.616088512,
+      "files": [
+        {
+          "name": "qwen2.5-coder-3b-instruct-q8_0.gguf",
+          "size_bytes": 3616088512,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q8_0.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.813424+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 98028,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4@a3610ad4cf54e09d73ce14801beade7568287d5f:4bit",
+      "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4",
+      "revision": "a3610ad4cf54e09d73ce14801beade7568287d5f",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GPTQ",
+      "quant": "4bit",
+      "quant_method": "GPTQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 2067756448,
+      "file_size_gb": 2.067756448,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 2067756448,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4/resolve/a3610ad4cf54e09d73ce14801beade7568287d5f/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4/resolve/a3610ad4cf54e09d73ce14801beade7568287d5f/model.safetensors?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4/tree/a3610ad4cf54e09d73ce14801beade7568287d5f",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.934215+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 968,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ@8e8ed243bbe6f9a5aff549a0924562fc719b2b8a:4bit",
+      "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+      "revision": "8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "AWQ",
+      "quant": "4bit",
+      "quant_method": "AWQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 5570829760,
+      "file_size_gb": 5.57082976,
+      "files": [
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "size_bytes": 3996422976,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ/resolve/8e8ed243bbe6f9a5aff549a0924562fc719b2b8a/model-00001-of-00002.safetensors?download=true"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "size_bytes": 1574406784,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ/resolve/8e8ed243bbe6f9a5aff549a0924562fc719b2b8a/model-00002-of-00002.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ/tree/8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-AWQ/tree/8e8ed243bbe6f9a5aff549a0924562fc719b2b8a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.964987+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 765638,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF@13fb94bfda8c8cf22497dc57b78f391a9acb426a:Q2_K",
+      "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q2_K",
+      "quant_method": "GGUF:Q2_K",
+      "bits_per_weight": 2,
+      "size_bytes": 3015940032,
+      "file_size_gb": 3.015940032,
+      "files": [
+        {
+          "name": "qwen2.5-coder-7b-instruct-q2_k.gguf",
+          "size_bytes": 3015940032,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q2_k.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q2_k.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.931754+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 372838,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF@13fb94bfda8c8cf22497dc57b78f391a9acb426a:Q3_K_M",
+      "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 3808391104,
+      "file_size_gb": 3.808391104,
+      "files": [
+        {
+          "name": "qwen2.5-coder-7b-instruct-q3_k_m.gguf",
+          "size_bytes": 3808391104,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q3_k_m.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q3_k_m.gguf?download=true",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.931769+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 372838,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4@3d0e91af138113d0b17d8011adf140d22423d13e:4bit",
+      "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+      "revision": "3d0e91af138113d0b17d8011adf140d22423d13e",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GPTQ",
+      "quant": "4bit",
+      "quant_method": "GPTQ:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 5575381144,
+      "file_size_gb": 5.575381144,
+      "files": [
+        {
+          "name": "model-00001-of-00002.safetensors",
+          "size_bytes": 3999234216,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4/resolve/3d0e91af138113d0b17d8011adf140d22423d13e/model-00001-of-00002.safetensors?download=true"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors",
+          "size_bytes": 1576146928,
+          "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4/resolve/3d0e91af138113d0b17d8011adf140d22423d13e/model-00002-of-00002.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4/tree/3d0e91af138113d0b17d8011adf140d22423d13e",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4/tree/3d0e91af138113d0b17d8011adf140d22423d13e",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.967968+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 476050,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Llama-3.2-3B-Instruct-GGUF@5ab33fa94d1d04e903623ae72c95d1696f09f9e8:Q4_K_M",
+      "repo_id": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "name": "Llama-3.2-3B-Instruct",
+      "params_b": 3.21,
+      "model_family": "llama",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 2019377696,
+      "file_size_gb": 2.019377696,
+      "files": [
+        {
+          "name": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+          "size_bytes": 2019377696,
+          "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.971507+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "max_position_embeddings": 131072,
+        "source": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct/resolve/006f5dcd1393c3add266de40994ba96225e9689d/config.json"
+      },
+      "downloads": 190566,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Llama-3.2-3B-Instruct-GGUF@5ab33fa94d1d04e903623ae72c95d1696f09f9e8:Q5_K_M",
+      "repo_id": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "name": "Llama-3.2-3B-Instruct",
+      "params_b": 3.21,
+      "model_family": "llama",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 2322154016,
+      "file_size_gb": 2.322154016,
+      "files": [
+        {
+          "name": "Llama-3.2-3B-Instruct-Q5_K_M.gguf",
+          "size_bytes": 2322154016,
+          "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q5_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q5_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.971516+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "max_position_embeddings": 131072,
+        "source": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct/resolve/006f5dcd1393c3add266de40994ba96225e9689d/config.json"
+      },
+      "downloads": 190566,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Llama-3.2-3B-Instruct-GGUF@5ab33fa94d1d04e903623ae72c95d1696f09f9e8:Q8_0",
+      "repo_id": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "name": "Llama-3.2-3B-Instruct",
+      "params_b": 3.21,
+      "model_family": "llama",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 3421899296,
+      "file_size_gb": 3.421899296,
+      "files": [
+        {
+          "name": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+          "size_bytes": 3421899296,
+          "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q8_0.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.971523+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "max_position_embeddings": 131072,
+        "source": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct/resolve/006f5dcd1393c3add266de40994ba96225e9689d/config.json"
+      },
+      "downloads": 190566,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF@9eadc66189c7641e1ddd226b8267a9119b2ce2d4:Q3_K_M",
+      "repo_id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 824178784,
+      "file_size_gb": 0.824178784,
+      "files": [
+        {
+          "name": "Qwen2.5-1.5B-Instruct-Q3_K_M.gguf",
+          "size_bytes": 824178784,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q3_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q3_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/tree/9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.776647+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 69125,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF@9eadc66189c7641e1ddd226b8267a9119b2ce2d4:Q4_K_M",
+      "repo_id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 986048768,
+      "file_size_gb": 0.986048768,
+      "files": [
+        {
+          "name": "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+          "size_bytes": 986048768,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/tree/9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.776656+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 69125,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF@9eadc66189c7641e1ddd226b8267a9119b2ce2d4:Q5_K_M",
+      "repo_id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 1125050624,
+      "file_size_gb": 1.125050624,
+      "files": [
+        {
+          "name": "Qwen2.5-1.5B-Instruct-Q5_K_M.gguf",
+          "size_bytes": 1125050624,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q5_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q5_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/tree/9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.776660+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 69125,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF@9eadc66189c7641e1ddd226b8267a9119b2ce2d4:Q8_0",
+      "repo_id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 1646573312,
+      "file_size_gb": 1.646573312,
+      "files": [
+        {
+          "name": "Qwen2.5-1.5B-Instruct-Q8_0.gguf",
+          "size_bytes": 1646573312,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q8_0.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/tree/9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.776666+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 69125,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF@7c137640ef0332dfedb229f2504c58d83ed4307a:Q3_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 1590476032,
+      "file_size_gb": 1.590476032,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-3B-Instruct-Q3_K_M.gguf",
+          "size_bytes": 1590476032,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q3_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q3_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/tree/7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.816965+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 22804,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF@7c137640ef0332dfedb229f2504c58d83ed4307a:Q4_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 1929903360,
+      "file_size_gb": 1.92990336,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+          "size_bytes": 1929903360,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/tree/7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.816987+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 22804,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF@7c137640ef0332dfedb229f2504c58d83ed4307a:Q5_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 2224815360,
+      "file_size_gb": 2.22481536,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-3B-Instruct-Q5_K_M.gguf",
+          "size_bytes": 2224815360,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q5_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q5_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/tree/7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.817006+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 22804,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF@7c137640ef0332dfedb229f2504c58d83ed4307a:Q8_0",
+      "repo_id": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 3285476608,
+      "file_size_gb": 3.285476608,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-3B-Instruct-Q8_0.gguf",
+          "size_bytes": 3285476608,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/7c137640ef0332dfedb229f2504c58d83ed4307a/Qwen2.5-Coder-3B-Instruct-Q8_0.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-3B-Instruct-GGUF/tree/7c137640ef0332dfedb229f2504c58d83ed4307a",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.817015+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 22804,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF@1f629da0c8bed16b9e50cee91c70693650e66c35:Q3_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q3_K_M",
+      "quant_method": "GGUF:Q3_K_M",
+      "bits_per_weight": 3,
+      "size_bytes": 3808391968,
+      "file_size_gb": 3.808391968,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-7B-Instruct-Q3_K_M.gguf",
+          "size_bytes": 3808391968,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q3_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q3_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.934795+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 69917,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF@1f629da0c8bed16b9e50cee91c70693650e66c35:Q4_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q4_K_M",
+      "quant_method": "GGUF:Q4_K_M",
+      "bits_per_weight": 4,
+      "size_bytes": 4683074336,
+      "file_size_gb": 4.683074336,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+          "size_bytes": 4683074336,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.934806+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 69917,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF@1f629da0c8bed16b9e50cee91c70693650e66c35:Q5_K_M",
+      "repo_id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q5_K_M",
+      "quant_method": "GGUF:Q5_K_M",
+      "bits_per_weight": 5,
+      "size_bytes": 5444832032,
+      "file_size_gb": 5.444832032,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-7B-Instruct-Q5_K_M.gguf",
+          "size_bytes": 5444832032,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q5_K_M.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q5_K_M.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.934810+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 69917,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF@1f629da0c8bed16b9e50cee91c70693650e66c35:Q8_0",
+      "repo_id": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "GGUF",
+      "quant": "Q8_0",
+      "quant_method": "GGUF:Q8_0",
+      "bits_per_weight": 8,
+      "size_bytes": 8098525984,
+      "file_size_gb": 8.098525984,
+      "files": [
+        {
+          "name": "Qwen2.5-Coder-7B-Instruct-Q8_0.gguf",
+          "size_bytes": 8098525984,
+          "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q8_0.gguf?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q8_0.gguf?download=true",
+      "source": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.934814+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 69917,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "mlx-community/Llama-3.2-3B-Instruct-4bit@7f0dc925e0d0afb0322d96f9255cfddf2ba5636e:4bit",
+      "repo_id": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+      "revision": "7f0dc925e0d0afb0322d96f9255cfddf2ba5636e",
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "name": "Llama-3.2-3B-Instruct",
+      "params_b": 3.21,
+      "model_family": "llama",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "MLX",
+      "quant": "4bit",
+      "quant_method": "MLX:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 1807496278,
+      "file_size_gb": 1.807496278,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1807496278,
+          "url": "https://huggingface.co/mlx-community/Llama-3.2-3B-Instruct-4bit/resolve/7f0dc925e0d0afb0322d96f9255cfddf2ba5636e/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/mlx-community/Llama-3.2-3B-Instruct-4bit/resolve/7f0dc925e0d0afb0322d96f9255cfddf2ba5636e/model.safetensors?download=true",
+      "source": "https://huggingface.co/mlx-community/Llama-3.2-3B-Instruct-4bit/tree/7f0dc925e0d0afb0322d96f9255cfddf2ba5636e",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.997419+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "max_position_embeddings": 131072,
+        "source": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct/resolve/006f5dcd1393c3add266de40994ba96225e9689d/config.json"
+      },
+      "downloads": 22108,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit@8b403126fc14f14cfc99bb4cfa72ecbc129ea677:4bit",
+      "repo_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "params_b": 1.54,
+      "model_family": "qwen2",
+      "use_cases": [
+        "chat",
+        "writing",
+        "summarization"
+      ],
+      "format": "MLX",
+      "quant": "4bit",
+      "quant_method": "MLX:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 868628559,
+      "file_size_gb": 0.868628559,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 868628559,
+          "url": "https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-4bit/resolve/8b403126fc14f14cfc99bb4cfa72ecbc129ea677/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-4bit/resolve/8b403126fc14f14cfc99bb4cfa72ecbc129ea677/model.safetensors?download=true",
+      "source": "https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-4bit/tree/8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.779287+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json"
+      },
+      "downloads": 11449,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit@3dd939c621c08e5753d5b89f35a2642cd83b98ca:4bit",
+      "repo_id": "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit",
+      "revision": "3dd939c621c08e5753d5b89f35a2642cd83b98ca",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "params_b": 3.09,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "MLX",
+      "quant": "4bit",
+      "quant_method": "MLX:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 1736293090,
+      "file_size_gb": 1.73629309,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 1736293090,
+          "url": "https://huggingface.co/mlx-community/Qwen2.5-Coder-3B-Instruct-4bit/resolve/3dd939c621c08e5753d5b89f35a2642cd83b98ca/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/mlx-community/Qwen2.5-Coder-3B-Instruct-4bit/resolve/3dd939c621c08e5753d5b89f35a2642cd83b98ca/model.safetensors?download=true",
+      "source": "https://huggingface.co/mlx-community/Qwen2.5-Coder-3B-Instruct-4bit/tree/3dd939c621c08e5753d5b89f35a2642cd83b98ca",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:18.831489+00:00",
+      "config": {
+        "num_hidden_layers": 36,
+        "num_key_value_heads": 2,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/resolve/488639f1ff808d1d3d0ba301aef8c11461451ec5/config.json"
+      },
+      "downloads": 3497,
+      "license_note": "Check repository model card/license before downloading."
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit@019cc73c45c770444708a6dd8690c66243cc5c80:4bit",
+      "repo_id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit",
+      "revision": "019cc73c45c770444708a6dd8690c66243cc5c80",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "params_b": 7.61,
+      "model_family": "qwen2",
+      "use_cases": [
+        "coding",
+        "chat"
+      ],
+      "format": "MLX",
+      "quant": "4bit",
+      "quant_method": "MLX:4bit",
+      "bits_per_weight": 4,
+      "size_bytes": 4284346255,
+      "file_size_gb": 4.284346255,
+      "files": [
+        {
+          "name": "model.safetensors",
+          "size_bytes": 4284346255,
+          "url": "https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/resolve/019cc73c45c770444708a6dd8690c66243cc5c80/model.safetensors?download=true"
+        }
+      ],
+      "download_url": "https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/resolve/019cc73c45c770444708a6dd8690c66243cc5c80/model.safetensors?download=true",
+      "source": "https://huggingface.co/mlx-community/Qwen2.5-Coder-7B-Instruct-4bit/tree/019cc73c45c770444708a6dd8690c66243cc5c80",
+      "label": "external",
+      "fetched_at": "2026-11-08T23:11:19.014588+00:00",
+      "config": {
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "head_dim": 128,
+        "max_position_embeddings": 32768,
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json"
+      },
+      "downloads": 264233,
+      "license_note": "Check repository model card/license before downloading."
+    }
+  ],
+  "errors": [],
+  "note": "External Hub metadata only. No weights downloaded. Pinned revision URLs."
+}

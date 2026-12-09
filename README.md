@@ -46,3 +46,7 @@ node check.mjs
 node harness-check.mjs
 node benchmarks/train.mjs
 ```
+
+## Python quantization advisor
+
+This repository also contains the Python/Gradio quantization advisor and benchmark predictor (`app.py`, `advisor/`, `predictor/`, `chat/`, `data/`, `tests/`). See [docs/ADVISOR_README.md](docs/ADVISOR_README.md) for setup and usage, and [benchmarks/PYTHON_BENCHMARKS.md](benchmarks/PYTHON_BENCHMARKS.md) for its llama.cpp benchmark harness.
